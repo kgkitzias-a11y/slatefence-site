@@ -1,0 +1,323 @@
+# SlateFence
+
+> 100% offline local-only preflight workbench requiring human visual verification. Zero cloud child-photo uploads. Zero facial recognition or biometric processing.
+
+## Pages
+
+- [Offline school photo preflight for volume photographers](https://slatefence.com/)
+- [Desktop pricing and founding studios](https://slatefence.com/pricing/)
+- [Download the Free Local Preflight Scanner](https://slatefence.com/download/)
+- [Privacy architecture for school photography](https://slatefence.com/privacy-architecture/)
+- [Business terms, privacy policy and imprint](https://slatefence.com/legal/)
+- [A stuck Entagged code before GotPhoto upload](https://slatefence.com/guides/gotphoto-stuck-entagged-exif-fix/)
+- [Choosing a Futura QR Tag 2.0 alternative](https://slatefence.com/guides/futura-qr-tag-alternative/)
+- [PSPA 11 vs SPOA 14 for INDEX.TXT](https://slatefence.com/guides/pspa-11-vs-spoa-14-index-txt/)
+- [School photography without biometrics under the 2026 COPPA changes](https://slatefence.com/guides/school-photography-zero-biometrics-coppa-2026/)
+- [Correcting clock skew across picture-day cameras](https://slatefence.com/guides/multi-camera-clock-skew-volume-photography/)
+- [Pairing RAW and JPEG files from two card slots](https://slatefence.com/guides/raw-jpeg-dual-slot-pairing-school-shoots/)
+- [Recovering a blurry QR divider from the surrounding frames](https://slatefence.com/guides/blurry-qr-card-recovery-workflow/)
+- [PhotoDay matching and a local QR divider workflow](https://slatefence.com/guides/photoday-vs-qr-divider-workflow/)
+- [A preflight checklist for Captura and ImageQuix jobs](https://slatefence.com/guides/captura-imagequix-preflight-checklist/)
+- [Printing dual QR dividers on 350 gsm matte stock](https://slatefence.com/guides/offline-qr-divider-cards-350gsm-matte/)
+- [Sorting youth sports portraits across picture-day stations](https://slatefence.com/guides/youth-sports-picture-day-qr-sorting/)
+- [An offline preschool and daycare portrait workflow](https://slatefence.com/guides/preschool-daycare-offline-photo-workflow/)
+- [Synchronising multiple photographers at a dance recital](https://slatefence.com/guides/dance-recital-multi-photographer-sync/)
+- [Why NTFS hard links can surprise a photo editor](https://slatefence.com/guides/ntfs-hardlink-danger-photo-sorting/)
+- [Three free offline checks for school picture day](https://slatefence.com/guides/free-offline-school-photo-preflight-tools/)
+- [Field guides for volume photographers](https://slatefence.com/guides/)
+
+## Related
+
+- [Offline tools](https://tools.slatefence.com/)
+- [Technical specification](https://slatefence.com/llms-full.txt)
+
+## Product status · 2026-12-21
+
+Desktop specification, pending release. Windows x64 Portable and Setup .exe files and SHA-256 values await publication. macOS Universal planned. Releases: https://github.com/kgkitzias-a11y/slatefence-site/releases/latest
+
+## Privacy and review
+
+100% offline local-only preflight workbench requiring human visual verification. Zero cloud child-photo uploads. Zero facial recognition or biometric processing.
+
+Read-only intake — The scanner design reads the SD card without writing to it. Local previews, roster mappings and review decisions live in a separate workspace. Keep that folder outside cloud sync.
+
+No biometric processing — QR tokens, sequence and metadata suggest where to look. No facial recognition, face geometry, biometric templates or appearance matching. A person checks each uncertain assignment.
+
+Human-controlled delivery — The workbench does not upload child photos or publish galleries. A SHA-256 manifest records the reviewed file list. A hash can check file integrity. Only a reviewer can check the assignment.
+
+The browser utilities use local assets and CSP connect-src none. Loading pages requires a web request. Separate gallery transfers, backups and print services are outside the tools. No legal assurance is implied.
+
+## Intake and recovery
+
+Read the cards — Keep each camera and slot separate. Read the source media without changing it.
+
+Find the gaps — Compare QR dividers, camera timestamps and embedded codes. Flag conflicting evidence.
+
+Review the boundaries — Inspect the frames on either side of a divider. Resolve or hold each uncertain run.
+
+Export reviewed copies — Confirm the assignments and prepare a separate folder for the lab or gallery.
+
+Link RAW, JPEG and XMP by body, slot and sequence. Align working timelines with shared slates. Review a blurred divider, a missing boundary or repeated camera code with the surrounding frames. Preserve originals. Use verified copies for edits. Never use writable hard links for independent outputs.
+
+## Entagged candidate metadata
+
+Canon 0x8298 Copyright / Nikon ImageComment or UserComment / Fuji 0x9286 UserComment / Sony 0x2043 candidate. Verify camera model, firmware and metadata reader with known scans. Preserve ownership text. A repeated code requires evidence. Keep barcode_code and access_code separate.
+
+## Workflow matrix
+
+| Workflow | SlateFence desktop plan | Futura QR Tag 2.0 | Cloud-only sorting |
+| --- | --- | --- | --- |
+| First sort | Local review before delivery | Local QR split or group | After transfer to service |
+| Review | Loupe, Boundary Board and tag checks | Simulation and reports | Depends on provider |
+| Handoff | Reviewed copies and yearbook index | Sorted or renamed files | Gallery-specific tools |
+| Cost | Free evaluation · Solo €249/yr | Listed at $99/yr | Varies by service |
+
+PhotoDay and Captura/ImageQuix direct packaging are future targets. The tools do not publish galleries.
+
+## PSPA 11 vs SPOA 14 INDEX.TXT
+
+| Position | PSPA classic | SPOA 2023–24 |
+| --- | --- | --- |
+| 1–3 | Volume, image folder, filename | Same |
+| 4–6 | Grade, last name, first name | Same |
+| 7–9 | Homeroom, period, teacher | Same |
+| 10–11 | Track, department | Same |
+| 12–14 | Outside default layout | Title, image size, suffix |
+
+UTF-8, tab delimiters, CRLF including the last record. Empty fields retain tabs. Exact default width only. Neither reserves Subject ID. Use a documented field or the filename stem. The validator flags missing paths, names, duplicates and formula prefixes. It cannot inspect referenced images.
+
+## Cards
+
+35 roster dividers plus a Class-End Fence Card. A4 four-up with two QR EC-H symbols and Code 128B for the same token. Keep the separately downloaded map private. Test matte stock and the printed fallback.
+
+## Annual plans and passes · EUR · B2B excluding tax
+
+| Plan | Price | Licence | Scope |
+| --- | --- | --- | --- |
+| Free | €0 | Unlimited installs | Full 50-frame Sample Shoot. One real-folder evaluation export of up to 50 frames per install. |
+| 72-Hr Rescue Pass | €49 | 1 machine · once | Full exports for 72 hours after activation. Apply the full €49 to an annual upgrade within 14 days. |
+| Solo | €249 | 2 seats · per year | Entagged audit, 2-camera clock sync, Boundary Board, QR Studio, paired RAW + JPEG + XMP, GotPhoto and PSPA/SPOA exports. |
+| Pro | €499 | 5 seats · per year | Everything in Solo plus 3+ camera stations, batch queues, branded fact sheets, custom format packs and priority support. |
+| Lab | €999 | 15 seats · per year | Everything in Pro plus cross-shoot audit exports, partner card templates and a four-business-hour response during August–October. |
+
+Founding 25-Studio 3-Year Lock — The first 25 founding studios lock their annual rate for three years. Solo €199, Pro €399 or Lab €799. The 150-day delivery SLA starts on your purchase date.
+
+Paddle Billing as merchant of record. Full refund if the project stops or delivery misses the SLA. Annual orders have a 30-day refund window following purchase or founding delivery. Provisional 45-day offline licence then day-31 annual .sflicense. 30-day offline grace, permanent read-only history. Free above 50 frames gives aggregate counts and three loupe inspections with no platform exports.
+
+## Publisher
+
+Prymna Software (a trading name of PRYMNA O.E., Nikitara 11, Elliniko 16777, Greece)
+
+SlateFence is not affiliated with GotPhoto, PhotoDay, Captura/ImageQuix, Camera Futura, or Foolography/Entagged.
+
+## Field notes
+
+### A stuck Entagged code before GotPhoto upload
+
+https://slatefence.com/guides/gotphoto-stuck-entagged-exif-fix/
+
+If the same code follows several different divider cards, pause the upload. Check one camera at a time, compare the code against the original roster, and rebuild the affected assignments on copies. A repeated copyright notice alone gives you no reason to remove metadata.
+
+Establish the field — Take two test exposures with different disposable codes on the same body. Read the original files with a metadata viewer that shows tag groups. Save the field name and the values you actually observe. Treat the table as a search list. Camera firmware and conversion software can change what you see.
+
+Classify the repeat — Set aside blank fields and ordinary rights text. Compare token-shaped values with both the barcode and gallery access columns. An unfamiliar static token might belong to a previous job. Give it its own review entry even if none of today’s families has that code.
+
+Locate both ends — Follow the station sequence past each marker until a fresh scan matches the correct roster entry again. Check for a second failure where tags go blank. Include the first portrait after the recovery in your notes and mark any uncertain boundary for the operator who ran that station.
+
+Prepare a small import — Build a mapping for reviewed JPEG copies with the exact fields accepted by the destination. Keep the scanned barcode separate from the parent access code. Confirm the destination’s precedence rules before importing a CSV alongside embedded tags. Inspect one controlled test gallery before you release the batch.
+
+### Choosing a Futura QR Tag 2.0 alternative
+
+https://slatefence.com/guides/futura-qr-tag-alternative/
+
+Choose a sorter by running a small job with a known missing divider. Futura QR Tag 2.0 covers local QR splitting and grouping. SlateFence’s planned desktop workflow adds a separate human review step for uncertain boundaries, camera clocks and yearbook delivery. Test the work your studio actually repeats.
+
+Build a reference job — Use stand-in cards and objects. Photograph a clean sequence, repeat one code after a break, then deliberately omit a card. Include a RAW and JPEG pair plus an existing edit sidecar. Write down the intended files for each folder before opening either program.
+
+Test a clean run — Choose the settings you would use on a Monday morning. Run the available simulation or preview. Count the steps from mounting the cards to a folder that another operator could understand. Include any manual renaming and any rework needed to preserve leading zeroes.
+
+Time the exception separately — Ask another operator to find the missing marker without showing the answer key. Record which neighbouring images they could inspect and how they returned to the original grouping after a wrong decision. Use the browser exercise to discuss the review interaction while the desktop build is pending.
+
+Price the handoff — Compare the annual charge, number of machines and actual minutes spent preparing a delivery. Check current system requirements and renewal terms directly with each publisher. Include time spent converting names back into lab IDs when the next application requires anonymous filenames.
+
+### PSPA 11 vs SPOA 14 for INDEX.TXT
+
+https://slatefence.com/guides/pspa-11-vs-spoa-14-index-txt/
+
+Classic PSPA reserves eleven fields. The 2023–24 SPOA layout keeps those positions and adds title, image size and suffix. Confirm the requested version, preserve tabs for blank values and use CRLF record endings. Both default layouts put the image filename in position three.
+
+Ask for a receiving example — Request a redacted accepted row and its matching folder tree. Write down the encoding, allowed characters and whether the importer expects a header. A local extension may be entirely intentional. Ask for the field names in the README before removing a column.
+
+Construct a minimum row — Start with the exact volume, directory and filename including the extension. Add a test grade, surname and given name. Reserve the rest of the positions even if the school supplied no corresponding values. Count ten tab characters for the classic layout and thirteen for the newer one.
+
+Choose your duplicate key — Neither default reserves a dedicated Subject ID field. When the studio encodes that ID in the image stem, use the default setting. For a documented local mapping select the correct position. Duplicate family names alone say very little about whether two portraits belong to one person.
+
+Inspect the import — Check the grade grouping, title display and a record with a blank middle field in a private preview. Compare the image against the actual approved selection. A parser can accept the row even if it points to last season’s portrait with the same filename.
+
+### School photography without biometrics under the 2026 COPPA changes
+
+https://slatefence.com/guides/school-photography-zero-biometrics-coppa-2026/
+
+Use opaque divider codes and human review to associate portraits with roster entries without measuring faces. Keep the key and images on controlled local storage. COPPA can cover a child’s image even when no biometric identifier is created. Review the online gallery and consent process separately with counsel.
+
+Draw the boundary — List the devices, software and people that can see the roster. Include removable media, print queues and shared folders. Draw a separate arrow for a file copied into a gallery uploader. Name the organisation responsible for that decision and the person who can stop the transfer.
+
+Describe the matching method — Explain that a photographed code identifies a proposed break in a sequence. An operator checks that break against a roster and capture notes. SlateFence’s design omits facial recognition, face geometry, biometric templates and appearance matching. Document any different processing performed by other software.
+
+Read the relevant definitions — The amended FTC rule at 16 CFR Part 312 covers certain online services and includes biometric identifiers within personal information. Illinois BIPA distinguishes photographs from scans of face geometry. GDPR Article 9 addresses biometric data used for unique identification. Send questions about applicability and authorisation to the responsible legal reviewer.
+
+Demonstrate the workflow — Use artificial IDs and still-life photographs during a district meeting. Disconnect after loading the browser tool, print a sample divider to a local destination and explain where the resulting map resides. Identify the point where a separate gallery service would first receive a file.
+
+### Correcting clock skew across picture-day cameras
+
+https://slatefence.com/guides/multi-camera-clock-skew-volume-photography/
+
+Photograph the same timing reference on every camera near the beginning and end of each session. Calculate the difference for each body, apply it to a working timeline and check a known boundary. Keep each camera’s original capture times available for review.
+
+Set a reference — Choose a visible clock that all photographers can capture without sharing a network. Take several exposures of the same running display. Log the station and body label. A photographed time display lets you compare the digits in each frame even when shutters fire a moment apart.
+
+Compute the sign — Subtract the reference reading from the camera reading. In the example Camera B is eighteen seconds ahead at opening. Subtract eighteen seconds from its displayed time to align the first interval. Check your sign against the opening slate before applying it to hundreds of files.
+
+Check for discontinuities — Compare the midpoint with the expected trend. A smooth change from eighteen to twenty seconds suggests a midpoint correction near nineteen. A sudden hour change suggests a settings change or a different clock convention. Split the timeline where the discontinuity occurs and obtain a fresh reference for each segment.
+
+Check the merged order — Find one divider photographed from both stations. Inspect its neighbouring portraits in the adjusted sequence and in each independent camera run. If two exposures still share a timestamp, keep the local frame order and record the tie. Avoid inferring who stood where from a rounded second.
+
+### Pairing RAW and JPEG files from two card slots
+
+https://slatefence.com/guides/raw-jpeg-dual-slot-pairing-school-shoots/
+
+Copy each slot to its own labelled folder. Pair files by camera, capture sequence and filename stem, then use time and exposure details to investigate conflicts. Keep XMP sidecars attached to their intended originals. A matching number across two cameras is weak evidence.
+
+Preserve physical origin — Label the card case, camera and slot before mounting anything. Copy entire directory trees. A numeric camera folder may distinguish two files after a counter wraps at the end of a long event. Keep that folder in your inventory even if your editor hides it.
+
+Build a candidate list — Group by configured camera identity and original sequence. Compare matching stems within each group. When the manufacturer uses different prefixes between slots, establish the translation with several clean pairs at the start and end. Keep the two original names in the mapping.
+
+Resolve ambiguous pairs — Compare capture seconds, subseconds where present, and exposure values. Open embedded previews for the remaining conflicts. Two frames from the same burst may share nearly every setting. Leave them separate if neither the directory order nor the photographed content establishes the pair.
+
+Test the next application — Copy a small run into a new workspace with the intended final names. Open the RAW file in the actual editor. Check that the edit state, orientation and preview agree with the reference. Reopen after closing the catalogue to catch dependencies on the original path.
+
+### Recovering a blurry QR divider from the surrounding frames
+
+https://slatefence.com/guides/blurry-qr-card-recovery-workflow/
+
+Inspect the original divider at higher magnification. Compare its second symbol, printed fallback and neighbouring frames with the attendance log. If those sources disagree, hold the affected portraits out of delivery until a human can establish the boundary.
+
+Bracket the uncertainty — Place the last clean marker on the left and the next clean marker on the right. Include the portraits either side of the blurred card. Count how many distinct starts the attendance notes predict in that interval. One unreadable marker can hide a second missed card.
+
+Inspect both ends — Try a magnified view and a temporary contrast or inversion change. Compare the symbols separately. If one decodes, compare the result character by character with the printed token. Confirm that the token appears on the current job’s map before associating any portraits.
+
+Consult the operator — Ask whether the photographer held a card twice, skipped a waiting student or handled a sibling pair. Give the operator the station, time range and neighbouring card numbers. An expected alphabetical sequence is useful context but a late arrival can invalidate it.
+
+Record the decision — Place the boundary immediately before the confirmed run and remove the marker from the delivery selection. Check the last portrait of the earlier run and the first portrait after the marker. Keep the source slate available in case a second reviewer questions the placement.
+
+### PhotoDay matching and a local QR divider workflow
+
+https://slatefence.com/guides/photoday-vs-qr-divider-workflow/
+
+Choose the association method before picture day. A QR divider marks a change in capture order. PhotoDay’s documented FaceFind workflow uses reference images for matching. A studio can prepare files locally, then assess gallery access, matching options and authorisation as a separate step.
+
+Write the requirements — Ask the client which matching techniques are acceptable and whether any image can leave the studio before review. Include group photos, staff, late arrivals and families that decline a particular method. Decide who answers a correction request after delivery.
+
+Try a small divider job — Use three artificial subjects and photograph each divider before the corresponding still life. Return to the first code for a retake. Check whether the operator can reunite those runs without moving the intervening portraits. Save the mapping outside the intended upload folder.
+
+Check the gallery configuration — Read the current help for the exact gallery type on the account. Ask how references are added, how mismatches are corrected and what happens to previously published files. If the contract restricts a technique, obtain written confirmation about the applicable settings before introducing client material.
+
+Inspect the recipient view — Using an authorised test account, open the destination as a recipient. Check individual visibility, a shared image and the replacement of a withdrawn frame. Close that session and use a separate test account for the next subject to avoid carrying permissions across the test.
+
+### A preflight checklist for Captura and ImageQuix jobs
+
+https://slatefence.com/guides/captura-imagequix-preflight-checklist/
+
+Before handing a job to a Captura or ImageQuix workflow, confirm the receiving product, roster mapping, filenames and replacement policy. Test a tiny private batch with a group image and a retake. Keep all source cards separate until the receiver confirms the import.
+
+Freeze the roster version — Ask the job owner for the latest approved list. Record the revision label and any additions made on paper. Resolve conflicting identifiers before opening a project. A corrected spelling should follow the same stable key unless the receiver explicitly requests a new one.
+
+Separate output categories — Put individual portraits and group selections into distinct working folders. Hold omitted or unconfirmed images elsewhere. Keep original RAWs, sidecars and photographed slates outside the import root. Ask whether the receiving tool scans subfolders automatically and test that behaviour with disposable files.
+
+Map every destination field — Write down the local value, expected destination and transformation for each field. Include blank values, character encoding, filename extension and any leading zeros. Import two records with the same surname and confirm that the receiving operator can distinguish them without relying on display order.
+
+Test a correction — Send a newly named derivative to the test project using the receiver’s documented replacement process. Reopen the preview and ask which image now appears as the selected portrait. Check for an unintended second item and inspect any package or crop already attached to the previous selection.
+
+### Printing dual QR dividers on 350 gsm matte stock
+
+https://slatefence.com/guides/offline-qr-divider-cards-350gsm-matte/
+
+Use 350 gsm matte card only when the printer and selected feed path support it. Print the A4 vector PDF at actual size, trim outside the white margins and photograph a test card under the real lights. Compare both QR readings with the barcode and printed fallback.
+
+Generate a trial page — Load the synthetic roster and use a short group code. Save the PDF and companion map together in a local test directory. Open the first page at high magnification. The symbol edges should remain sharp as the view grows. Check that the group appears on the closing card.
+
+Set the print scale — Choose A4, actual size and the correct paper path. Disable additional pages per sheet because the file already places four cards on each page. Check for missing trim marks on all sides. If the printer clips a corner, resolve its printable area before cutting the stack.
+
+Test under flash — Hold a cut card where the subject will stand. Photograph it head on and at the angle an assistant naturally uses. Try the farthest working distance and the fastest normal handoff. Inspect the smaller pattern cells on the original file and compare the two ends of the card.
+
+Check the backup route — Cover one symbol with plain paper and read the other. Compare the linear barcode with the complete printed token, including the vertical bar. Test whether your scanner app adds a line ending or removes punctuation. Correct the reader configuration before distributing any cards.
+
+### Sorting youth sports portraits across picture-day stations
+
+https://slatefence.com/guides/youth-sports-picture-day-qr-sorting/
+
+Keep one capture sequence per station. Use an individual divider for each athlete, a separate group marker for the team and a closing card for the session. Reconcile those runs with attendance before joining results from different cameras.
+
+Divide the queues — Give each station a labelled card stack, a station log and a place for used cards. Put the team code on the outside of its envelope. Keep walk-up cards in a separate numbered sequence so an assistant can issue a fresh code without borrowing from an absent athlete.
+
+Photograph every transition — Start the run with the printed divider in view. Let the assistant call the card number and record any interruption. If a parent asks for a sibling photograph, create a group entry with the authorised participants. Resume individual work with a fresh visible marker.
+
+Close the team — Photograph the end card at each active station. Compare the number of unique checked-in athletes with the number of completed individual runs. Explain any extra starts as repeats or retakes. Account for early departures separately from athletes who never arrived at the field.
+
+Merge by event — Review the individual sequences first. Then join visits using the approved athlete key and team context. Inspect group selections separately and confirm the intended audience. Ask the coach to resolve roster changes before attaching a temporary code to a permanent record.
+
+### An offline preschool and daycare portrait workflow
+
+https://slatefence.com/guides/preschool-daycare-offline-photo-workflow/
+
+Use a short room code and one opaque divider per authorised visit. Have a designated staff member confirm attendance and exceptions. Keep the roster separate from the printed stack, allow interrupted sessions and check the final selection against the centre’s current instructions.
+
+Confirm the morning list — Ask the centre to identify the staff member who can confirm changes. Review participation and permitted uses privately. Agree how a withdrawal reaches every station. Keep any administrative notes outside the card generator. It needs only an opaque roster reference to produce a matching card.
+
+Prepare a small stack — Print just the cards needed for that room. Keep unused and completed cards in separate envelopes. A teacher can read the card number from a controlled list while the photographer checks the printed fallback. Avoid placing names on a board visible in the background of other portraits.
+
+Mark interruptions — When the session pauses, close the current run in the notes. Photograph the divider again before resuming, even if the camera has stayed in the same position. Give a return visit a new sequence number so a reviewer can preserve both attempts until staff confirm the selection.
+
+Review before leaving — Count completed visits with the staff member. Distinguish an authorised absence from a missing divider and confirm which groups need additional review. Secure both envelopes and collect discarded prints. Close the local session before moving the workstation into a shared area.
+
+### Synchronising multiple photographers at a dance recital
+
+https://slatefence.com/guides/dance-recital-multi-photographer-sync/
+
+Align camera clocks at each act, then keep the stage, portrait and backstage sequences separate. Record the routine alongside each dancer’s code. Repeated appearances can be intentional, especially after costume changes. Review every proposed merge against the running order.
+
+Mark common times — Ask all photographers to capture a visible clock before the opening act. Repeat after intermission and at the end. Note the camera body beside each reading. If a spare body arrives halfway through, create a separate entry with its first reliable timing reference.
+
+Record actual stage order — Have one operator mark each start and finish in the programme. Record swaps, encores and any routines that restart. A scheduled start of seven o’clock gives a useful search point, but the stage manager’s observed cue is a better reference for a delayed show.
+
+Build independent runs — At the portrait station photograph a divider for each visit and write the routine in the log. At the stage camera mark the group interval. A dancer stepping away from a portrait session should never automatically close a performance sequence being photographed elsewhere.
+
+Review repeated codes — Group visits provisionally by performer key and routine. Compare the two photographed markers, the timing notes and the expected cast. Keep stage selections in the group route until the authorised reviewer has determined where those images can appear.
+
+### Why NTFS hard links can surprise a photo editor
+
+https://slatefence.com/guides/ntfs-hardlink-danger-photo-sorting/
+
+An NTFS hard link gives another path to the same file. An in-place metadata edit through the sorted path can also change the bytes visible through the original path. Use independent copies for files that an editor or importer can modify.
+
+Stop automatic writes — Close applications that can update captions or previews in the image files. Preserve both directory trees while you investigate. If you have an earlier independent backup, keep it disconnected from the working volume and record when that backup was made.
+
+Check identity — On Windows inspect a representative file with the documented fsutil hardlink list command and a quoted file path. Compare the returned names with the intake and sorted paths. Repeat for sidecars and a second output directory. A single ordinary copy cannot establish how the entire job was created.
+
+Rehearse on disposable data — Build a tiny test job using a picture of an object. Run the normal sorter and inspect the resulting names. Try a caption edit on the disposable output and compare the original again. An editor that replaces the file may behave differently from a tool that updates bytes in place.
+
+Rebuild writable outputs — Choose a new empty directory. Make actual copies from the verified source and compare file counts and hashes before opening them in the editor. Confirm that the sorted paths have independent file identities. Keep the previous tree untouched until the new delivery has been reviewed.
+
+### Three free offline checks for school picture day
+
+https://slatefence.com/guides/free-offline-school-photo-preflight-tools/
+
+Prepare sample dividers, practise three common assignment decisions and validate a yearbook index in separate local browser tools. Load each page before disconnecting. The tools work on the page already open, and the sandbox supplies its own synthetic frames.
+
+Prepare the browser — Open the three tool pages in separate tabs on the approved workstation. Wait for the controls to respond and load the sample data. Disconnect the network and leave the tabs open. Use local storage for downloads. Refreshing a closed page may require access to the site again.
+
+Print a sample — Generate the twelve-record set and save its matching map. Count the dividers and find the closing card. Read the first and last tokens from the PDF and compare them with the same numbered entries in the map. Print one sheet to check margins and feed direction.
+
+Practise recovery — Focus the sandbox strip. Move between issues with J and K, then step to the neighbouring frame with an arrow key. Try the loupe and Glare Boost. Resolve the blurred divider, split the missed boundary and correct the carried tag. Undo the last decision and inspect the assignment again.
+
+Check both profiles — Load the classic sample and locate its duplicate ID, missing filename and formula prefix. Download the diagnostic text and inspect the row references. Load the newer sample, switch to eleven columns deliberately and observe the width warnings. Restore fourteen columns before evaluating the result.

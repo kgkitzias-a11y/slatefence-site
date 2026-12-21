@@ -1,0 +1,32 @@
+# SlateFence
+
+> 100% offline local-only preflight workbench requiring human visual verification. Zero cloud child-photo uploads. Zero facial recognition or biometric processing.
+
+## Pages
+
+- [Offline school photo preflight for volume photographers](https://slatefence.com/)
+- [Desktop pricing and founding studios](https://slatefence.com/pricing/)
+- [Download the Free Local Preflight Scanner](https://slatefence.com/download/)
+- [Privacy architecture for school photography](https://slatefence.com/privacy-architecture/)
+- [Business terms, privacy policy and imprint](https://slatefence.com/legal/)
+- [A stuck Entagged code before GotPhoto upload](https://slatefence.com/guides/gotphoto-stuck-entagged-exif-fix/)
+- [Choosing a Futura QR Tag 2.0 alternative](https://slatefence.com/guides/futura-qr-tag-alternative/)
+- [PSPA 11 vs SPOA 14 for INDEX.TXT](https://slatefence.com/guides/pspa-11-vs-spoa-14-index-txt/)
+- [School photography without biometrics under the 2026 COPPA changes](https://slatefence.com/guides/school-photography-zero-biometrics-coppa-2026/)
+- [Correcting clock skew across picture-day cameras](https://slatefence.com/guides/multi-camera-clock-skew-volume-photography/)
+- [Pairing RAW and JPEG files from two card slots](https://slatefence.com/guides/raw-jpeg-dual-slot-pairing-school-shoots/)
+- [Recovering a blurry QR divider from the surrounding frames](https://slatefence.com/guides/blurry-qr-card-recovery-workflow/)
+- [PhotoDay matching and a local QR divider workflow](https://slatefence.com/guides/photoday-vs-qr-divider-workflow/)
+- [A preflight checklist for Captura and ImageQuix jobs](https://slatefence.com/guides/captura-imagequix-preflight-checklist/)
+- [Printing dual QR dividers on 350 gsm matte stock](https://slatefence.com/guides/offline-qr-divider-cards-350gsm-matte/)
+- [Sorting youth sports portraits across picture-day stations](https://slatefence.com/guides/youth-sports-picture-day-qr-sorting/)
+- [An offline preschool and daycare portrait workflow](https://slatefence.com/guides/preschool-daycare-offline-photo-workflow/)
+- [Synchronising multiple photographers at a dance recital](https://slatefence.com/guides/dance-recital-multi-photographer-sync/)
+- [Why NTFS hard links can surprise a photo editor](https://slatefence.com/guides/ntfs-hardlink-danger-photo-sorting/)
+- [Three free offline checks for school picture day](https://slatefence.com/guides/free-offline-school-photo-preflight-tools/)
+- [Field guides for volume photographers](https://slatefence.com/guides/)
+
+## Related
+
+- [Offline tools](https://tools.slatefence.com/)
+- [Technical specification](https://slatefence.com/llms-full.txt)

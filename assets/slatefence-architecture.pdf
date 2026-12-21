@@ -1,0 +1,75 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [6 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.276 841.89] /Resources << /Font << /F 3 0 R /B 4 0 R /M 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 2322 >>
+stream
+0.36 0.12 0.28 rg 42 774 511 4 re f
+BT /B 24 Tf 42 735 Td (SlateFence  /  Architecture fact sheet) Tj ET
+BT /M 11 Tf 42 705 Td (DESKTOP DESIGN     /     LOCAL PROCESSING     /     21 DEC 2026) Tj ET
+0.36 0.12 0.28 rg
+BT /B 16 Tf 42 648 Td (Read-only intake) Tj ET
+0.08 g
+BT /F 11 Tf 42 624 Td (The scanner design reads the SD card without writing to it. Local previews, roster ) Tj ET
+BT /F 11 Tf 42 607 Td (mappings and review decisions live in a separate workspace. Keep that folder outside ) Tj ET
+BT /F 11 Tf 42 590 Td (cloud sync.) Tj ET
+0.36 0.12 0.28 rg
+BT /B 16 Tf 42 543 Td (No biometric processing) Tj ET
+0.08 g
+BT /F 11 Tf 42 519 Td (QR tokens, sequence and metadata suggest where to look. No facial recognition, face ) Tj ET
+BT /F 11 Tf 42 502 Td (geometry, biometric templates or appearance matching. A person checks each uncertain ) Tj ET
+BT /F 11 Tf 42 485 Td (assignment.) Tj ET
+0.36 0.12 0.28 rg
+BT /B 16 Tf 42 438 Td (Human-controlled delivery) Tj ET
+0.08 g
+BT /F 11 Tf 42 414 Td (The workbench does not upload child photos or publish galleries. A SHA-256 manifest ) Tj ET
+BT /F 11 Tf 42 397 Td (records the reviewed file list. A hash can check file integrity. Only a reviewer can ) Tj ET
+BT /F 11 Tf 42 380 Td (check the assignment.) Tj ET
+0.36 0.12 0.28 rg
+BT /B 16 Tf 42 333 Td (Browser tools) Tj ET
+0.08 g
+BT /F 11 Tf 42 309 Td (The tools read selected text locally and use synthetic sandbox frames. The page blocks ) Tj ET
+BT /F 11 Tf 42 292 Td (script connections. Hosting, browser extensions, printer queues and backups are ) Tj ET
+BT /F 11 Tf 42 275 Td (separate systems.) Tj ET
+0.36 0.12 0.28 rg
+BT /B 16 Tf 42 228 Td (Scope and responsibility) Tj ET
+0.08 g
+BT /F 11 Tf 42 204 Td (Technical summary only. This is not legal advice. The studio or district remains ) Tj ET
+BT /F 11 Tf 42 187 Td (responsible for its data controller decisions, retention policy and any separate ) Tj ET
+BT /F 11 Tf 42 170 Td (gallery transfer.) Tj ET
+BT /F 10 Tf 42 82 Td (Prymna Software \(a trading name of PRYMNA O.E., Nikitara 11, Elliniko 16777, Greece\)) Tj ET
+BT /F 10 Tf 42 63 Td (hello@slatefence.com   /   support@slatefence.com   /   privacy@slatefence.com) Tj ET
+BT /F 9 Tf 42 44 Td (SlateFence is not affiliated with GotPhoto, PhotoDay, Captura/ImageQuix, Camera Futura, or Foolography/Entagged.) Tj ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000333 00000 n 
+0000000483 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2856
+%%EOF
