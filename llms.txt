@@ -1,6 +1,8 @@
 # SlateFence
 
-> 100% offline local-only preflight workbench requiring human visual verification. Zero cloud child-photo uploads. Zero facial recognition or biometric processing.
+> SlateFence by Prymna Software (PRYMNA O.E., Greece) is an offline QR-divider preflight desktop tool for school and volume photographers on Windows x64. It uses photographed QR/Code 128 divider cards and file metadata, does not identify faces, and requires human sign-off before export. Independent of GotPhoto, PhotoDay, Captura/ImageQuix, Camera Futura, and Foolography/Entagged.
+
+Companion web tools at https://tools.slatefence.com are designed to run locally in your browser after initial page load; network APIs are blocked by CSP connect-src 'none' — verify in DevTools.
 
 ## Pages
 
@@ -28,5 +30,8 @@
 
 ## Related
 
-- [Offline tools](https://tools.slatefence.com/)
+- [QR divider sheets](https://tools.slatefence.com/qr-sheets/)
+- [INDEX.TXT validator](https://tools.slatefence.com/pspa-validator/)
+- [Rescue sandbox](https://tools.slatefence.com/rescue/)
+- [Browser tools](https://tools.slatefence.com/)
 - [Technical specification](https://slatefence.com/llms-full.txt)
