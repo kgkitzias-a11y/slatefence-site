@@ -36,13 +36,13 @@ Companion web tools at https://tools.slatefence.com are designed to run locally 
 - [Browser tools](https://tools.slatefence.com/)
 - [Technical specification](https://slatefence.com/llms-full.txt)
 
-## Product status · 2026-12-21
+## Product status · 2026-12-22
 
-Unsigned Windows x64 evaluation builds (v1.0.0) are published on GitHub Releases with SHA-256 checksums. Commercial code signing and paid license issuance remain pending. https://github.com/kgkitzias-a11y/slatefence-site/releases
+Unsigned Windows x64 evaluation builds (v1.0.1) are published on GitHub Releases with SHA-256 checksums. Commercial code signing and paid license issuance remain pending. https://github.com/kgkitzias-a11y/slatefence-site/releases
 
-Portable Windows x64 · https://github.com/kgkitzias-a11y/slatefence-site/releases/download/v1.0.0/SlateFence-1.0.0-Portable-x64.exe · 75c26572e91628750ea3193d9807c79a398a8c28b61e38fd63a21ccd93bf67f8 · 108.6
+Portable Windows x64 · https://github.com/kgkitzias-a11y/slatefence-site/releases/download/v1.0.1/SlateFence-1.0.1-Portable-x64.exe · 2995ab1f598e846e7236d60fe32b022fb916fe5c021fa2d83f1c4a5a123edfdf · 108.6
 
-Installer Windows x64 · https://github.com/kgkitzias-a11y/slatefence-site/releases/download/v1.0.0/SlateFence-1.0.0-Setup-x64.exe · 3e86a23aef7f3acb082b4ce7d6059d922d7261365b8e04fe4e2bac44fa5bcbc2 · 119.8
+Installer Windows x64 · https://github.com/kgkitzias-a11y/slatefence-site/releases/download/v1.0.1/SlateFence-1.0.1-Setup-x64.exe · 47d1e30995dcad544084246a002d5083e79bf957f97bf89139456895582d7afe · 119.9
 
 What is a QR divider card?
 A QR divider card is a printed marker photographed before a portrait sequence. Its code links the following frames to a roster entry until the next boundary. A second symbol and a readable text line give the reviewer other ways to check a blurred or partially covered card.
